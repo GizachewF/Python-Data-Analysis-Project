@@ -1,5 +1,5 @@
 # Python-Data-Analysis-Project
-This project demonstrates  web scraping by using yfinance and Beautiful soap library
+
 This project demonstrates how to analyze stock market data by combining two main approaches:
 
 Web scraping with BeautifulSoup – to extract financial revenue data from HTML tables.
